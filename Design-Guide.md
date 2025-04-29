@@ -11,14 +11,22 @@
 # Personas
 ## Name: Ambre
 Age: 14
+
 Job / Main activity: High school student
+
 Catchphrase: “I don’t want to do the dishes!!”
+
 What do they enjoy: Procrastinating, tablet games
+
 What do they not enjoy: Dishes, not receiving attention, being bored
 
 ## Name: Morgan
 Age: 20
+
 Job / Main activity: University student, fast food worker
+
 Catchphrase: “Get f***** loser”
+
 What do they enjoy: Videogames, PC building, painting Warhammer painting
+
 What do they not enjoy: Menial problems that are not real issues
