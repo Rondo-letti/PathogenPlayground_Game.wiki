@@ -1,9 +1,13 @@
+# Size Consistency 
+canvas size: 10000 px by 10000 px 
+
+
 # Inspiration / Vibe 
 * Perspective Blur from Night of the mini dead (love death and robots) 
 * Koral game (parallax effect, immersive depth and smooth player movement)
 * Geometry Wars (enemy kill effect) 
 
-
+**Visual Aesthetic moodboards (including full map/ in game view):**
 ![image](https://github.com/user-attachments/assets/4641fd2c-a8bc-4ffb-ade5-22cc689ac6ba)
 ![image](https://github.com/user-attachments/assets/182c48a6-05e8-4ada-a60c-d9bcb1306813)
 ![image](https://github.com/user-attachments/assets/96aefb33-bb35-436e-8702-67017d2ccc09)
@@ -34,8 +38,6 @@ Game progression is indicated by:
 
 # Colour Guide 
 
-# Size Consistency 
-canvas size: 10000 px by 10000 px 
 
 # Characters
 The characters will be relatively simple in design, as they will take up a small portion of the screen and need to have their roles interpreted through basic shape language. Given the counter-intuitive nature of the game (with the player being the biological antagonist) it will need to be clear what the players respective role is in this setting.
@@ -47,3 +49,5 @@ The characters will be relatively simple in design, as they will take up a small
 **White blood cells (enemies)**
 
 * To contrast the players sharpness the white blood cell will be more rounded out with soft edges- indicating it as a natural opposition. 
+
+# UI Design
