@@ -36,3 +36,12 @@ Game progression is indicated by:
 
 # Size Consistency 
 canvas size: 10000 px by 10000 px 
+
+# Characters
+The characters will be relatively simple in design, as they will take up a small portion of the screen and need to have their roles interpreted through basic shape language. Given the counter-intuitive nature of the game (with the player being the biological antagonist) it will need to be clear what the players respective role is in this setting.
+
+**Player (Pathogen)**
+The player needs to have some sharp/harsh edges and protruding spikes that communicate its hostility- whilst confining to what a standard spherical microscopic pathogen looks like. 
+
+**White blood cells (enemies)**
+To contrast the players sharpness the white blood cell will be more rounded out with soft edges- indicating it as a natural opposition. 
