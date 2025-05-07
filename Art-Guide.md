@@ -9,22 +9,24 @@
 ![image](https://github.com/user-attachments/assets/96aefb33-bb35-436e-8702-67017d2ccc09)
 
 # Overall Style 
-== In-Game Visuals ==
+'''In-Game Visuals'''
+
 The in-game visuals aim to create depth using multiple effects, such as:
 * Parallax
 * Lighting
 * Camera perspective blur
 
-The goal is to immerse the player more in the biological surroundings by focusing on artistic and visual elements. This is achieved through:
+The goal is to immerse the player more in the biological surroundings by focusing on artistic and visual elements of the map/background. This is achieved through:
 * Contrasting the relatively simplistic design of the player with a more detailed background and surroundings.
 * Placing more emphasis on the environment, such as using soft glowing lighting in the backdrop to give the environment an organic atmosphere (e.g., shining a light through a hand).
 
-=== Background and Foreground Styling ===
+'''Background and Foreground Styling'''
 * The background opts for soft blurred lines, creating a sense of depth.
 * The foreground elements are designed with sharper lines to distinguish borders and imply camera focus.
 * The player will be sharply silhouetted against the softer background elements, highlighting their presence in the scene.
 
-=== Game Progression Indicator ===
+'''Game Progression Indicator'''
+
 Game progression is indicated by:
 * A discoloured infection area.
 * Healthy areas will be represented with deep, vibrant red hues.
