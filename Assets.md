@@ -12,4 +12,12 @@
 * Cardiovascular system Parallax - Layer 1 - Red version 
 * Cardiovascular system Parallax - Layer 1 - Infected version 
 
-# UI Assests 
+# UI Assets 
+* Infection Progress Bar - Background 
+* Infection Progress Bar - Filler
+* Menu screen backdrop
+* Start Game button
+* How to Play Button
+* Menu button
+* Win screen 
+* Loss screen
