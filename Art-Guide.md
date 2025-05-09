@@ -1,13 +1,13 @@
 # Size Consistency 
 canvas size: 10000 px by 10000 px 
 
-
 # Inspiration / Vibe 
 * Perspective Blur from Night of the mini dead (love death and robots) 
 * Koral game (parallax effect, immersive depth and smooth player movement)
 * Geometry Wars (enemy kill effect) 
 
-**Visual Aesthetic moodboards (including full map/ in game view):**
+**Visual Aesthetic mood boards (including full map/ in game view):**
+
 ![image](https://github.com/user-attachments/assets/4641fd2c-a8bc-4ffb-ade5-22cc689ac6ba)
 ![image](https://github.com/user-attachments/assets/182c48a6-05e8-4ada-a60c-d9bcb1306813)
 ![image](https://github.com/user-attachments/assets/96aefb33-bb35-436e-8702-67017d2ccc09)
@@ -37,7 +37,13 @@ Game progression is indicated by:
 * Infected areas will be represented with a sickly greenish-yellow hue.
 
 # Colour Guide 
+Here is a rough guide of the colour palette of each level. Each level will be represented with a different colour scheme. This is so the player will be able to identify where they a located in the body and to also have diversity in each level through the use of colour. 
 
+Level one - the cardiovascular system will be represented by different shades of red and for some contrast orange.
+
+![Colour palette -red](https://github.com/user-attachments/assets/e0749bcc-7c26-4597-a03c-d22ca3c96c1c)
+
+Level two - the raspatory system will be mainly blue  
 
 # Characters
 The characters will be relatively simple in design, as they will take up a small portion of the screen and need to have their roles interpreted through basic shape language. Given the counter-intuitive nature of the game (with the player being the biological antagonist) it will need to be clear what the players respective role is in this setting.
