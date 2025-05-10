@@ -25,6 +25,10 @@ Comments abide by these conventions:
 * Capital letters and proper punctuation used
 * No full stop at the end
 
+For example:
+* // This is a comment
+  [code is here]
+
 
 
 
