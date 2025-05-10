@@ -1,12 +1,6 @@
 # Coding Standards
 
-Script Name
-Class
-Function
-Method
-Public Variable
-Private Variable
-Pascal Case is used for script names, classes, and methods.
+Pascal Case is used for script names, classes, methods, assets, and hierarchy elements.
 For example:
 * Script Name: PlayerController
 * Class: PlayerController
