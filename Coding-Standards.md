@@ -1,7 +1,8 @@
 # Coding Standards
 
 Pascal Case is used for script names, classes, methods, assets, and hierarchy elements.
-### For example:
+
+For example:
 * Script Name: PlayerController
 * Class: PlayerController
 * Method: PlayerController()
@@ -9,7 +10,8 @@ Pascal Case is used for script names, classes, methods, assets, and hierarchy el
 * Hierarchy: GameManager
 
 Camel Case is used for variable names.
-### For example:
+
+For example:
 * Variable: moveSpeed
 
 
