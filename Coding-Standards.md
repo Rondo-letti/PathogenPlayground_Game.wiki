@@ -1,7 +1,5 @@
 # Coding Standards
 
-***
-
 Script Name
 Class
 Function
@@ -22,8 +20,6 @@ For example:
 
 
 # Commenting
-
-***
 
 Commenting are used to explain the function of pieces of code in a concise sentence.
 
