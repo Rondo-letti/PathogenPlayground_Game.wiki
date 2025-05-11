@@ -17,7 +17,7 @@ For example:
 
 # Commenting
 
-Commenting are used to explain the function of pieces of code in a concise sentence.
+Commenting is used to explain the function of pieces of code in a concise sentence.
 
 Comments abide by these conventions:
 * Comments precede the corresponding code
