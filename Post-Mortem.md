@@ -13,7 +13,7 @@
 # What didn't go so well
 
 * Consistency interacting with Trello
-* Tech issues with finding / opening the build on the game test day for
+* Tech issues with finding / opening the build on the game test day
 
 # What you would have done differently
 
