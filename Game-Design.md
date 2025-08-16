@@ -1,3 +1,32 @@
+# Player and Non-Player Stats and Description
+## Player
+The Player is playing as an undiscovered lethal pathogen, which is incredibly contagious and must use its enhanced attributes to bypass any threats and ultimately infect and eliminate the host body.
+- Speed = 2 x Mouse Postion
+
+## Enemy Types
+The enemies in Pathogen Playground are based on White Blood Cells, which are vital to fighting off infection, such as the Protagnist/playable character.
+### Neutrophils (Base Enemy)
+The Neutrophils are the first enemy players will face in Pathogen Playground and have no innate abilities.
+- Speed = 3
+- Detection Range = 15
+- Despawn Distance = 30
+Special Power = Nil
+### Eosinophils (Dash Enemy)
+The Eosinophils are first found in level 3 and have the ability to dash towards the player.
+- Speed = 3
+- Detection Range = 10
+- Despawn Distance = 30
+Special Power (Dash) 
+- Dash Distance = 10
+- Cooldown = 2 
+### Lymphocytes (Explosive Enemy)
+- Speed = TBD
+- Detection Range = TBD
+- Despawn Distance = TBD
+Special Power (Explode)
+- Explosion Radius = TBD
+
+
 # Level Design 
 ## Level 1 - Cardiovascular System 
 
