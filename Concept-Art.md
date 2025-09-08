@@ -11,9 +11,13 @@
 ## Basic Enemy
 ![White blood cell](https://github.com/user-attachments/assets/1c1cecc7-0963-4d1b-b2f6-feda855eb344)
 
-## New Enemy Types (Dash & Explosive)
-<img width="2321" height="1293" alt="additional enemies concept 2" src="https://github.com/user-attachments/assets/16f6aa4c-b2f6-4baa-82d0-7c01d69c1e9e" />
-<img width="2366" height="1528" alt="additional enemies concept" src="https://github.com/user-attachments/assets/e3d3763b-074f-40b1-9d70-c71d0b876216" />
+## Dash Enemy
+<img width="1067" height="1143" alt="Dash enemy concepts 1" src="https://github.com/user-attachments/assets/b29f326f-bcab-49ad-b7bb-9e6a7a463a19" />
+<img width="1050" height="1122" alt="Dash enemy concepts 2" src="https://github.com/user-attachments/assets/d994fb5e-42c9-4f26-a47d-6537adc47056" />
+
+## Explosive Enemy
+<img width="1263" height="1293" alt="Explosive enemy concepts 1" src="https://github.com/user-attachments/assets/55205191-54c0-49be-9488-e20d6a23795c" />
+<img width="1322" height="1528" alt="explosive enemy concepts 2" src="https://github.com/user-attachments/assets/9182ccd7-255f-42ee-9432-69f4f2443918" />
 
 
 # Background Concept 
