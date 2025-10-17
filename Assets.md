@@ -1,7 +1,14 @@
 # Art Assets 
 
 ## Animation
-
+### Base Enemy
+* White Blood Cell_00001 - White Blood Cell_00299
+### Dash Enemy 
+* Dash_Main_Orb_00000 - Dash_Main_Orb_00299
+### Explosive Enemy
+* Comp 1_00000 - Comp 1_00299
+### Player
+* Comp_00000 - Comp_00299
 
 ## Sprites
 ### Player
