@@ -67,10 +67,39 @@
 * Infection ref image
 
 ### Level 3 (Digestive System)
-*
+* DetailsLayer_lvl3_NoParallax
+* HealthyBGwithStomachAcid
+* HealthyParallax1_lvl3
+* Lvl3_Borders_foreground
+* parallax 2_lvl3
+* WallDetailsLayer_Healthy_lvl3
+
+* InfectedBG_lvl3
+* InfectedDetails_lvl3
+* InfectedParallax_lvl3
+* InfecttedWallDetails
+* parallax_lvl3
+
+* Poop1
+* Poop 2
+* Poop 3
+
+* Additional_StomachAcid_layer
+* HealthyBG_lvl3_noStomachAcid
+* StomachAcidOverlayLayer
 
 ### Level 4 (Lymphatic System)
-*
+* Level 4 - LymphaticBackground
+* Level 4 - LymphaticBorder
+* Level 4 - LymphaticPaallax1Practical
+* Level 4 - LymphaticParallax2
+* Level 4 - LymphaticParallax3
+
+* Level 4 - LymphaticBackgroundInfected
+* Level 4 - LymphaticBorderInfected
+* Level 4 - LymphaticParallax2Infected
+* Level 4 - LymphaticParallax3Infected
+* Level 4 - LymphaticParallaxPracticalInfected
 
 ## UI Assets 
 * Infection Progress Bar - Background 
