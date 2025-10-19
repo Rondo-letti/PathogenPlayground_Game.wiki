@@ -117,20 +117,24 @@
 * LevelMenuLevel4Button
 * LevelMenuQuitButton
 ### MainMenu
-
+* MainMenuBackground
+* MainMenuFace
+* MainMenuHowToPlayButton
+* MainMenuLayer1
+* MainMenuLayer2
+* MainMenuLayer3
+* MainMenuLevelsButton
+* MainMenuPlayButton
+* MainMenuSmoke
+* MainMenuTitle
 ### PauseMenu
-
+* PauseMenuBackgroud
+* PauseMenuContinubutton
+* PauseMenuManinMenuButton
+* PauseMenuRetryButton
 ### WinMenu
-
-
-
-
-
-* Infection Progress Bar - Background 
-* Infection Progress Bar - Filler
-* Menu screen backdrop
-* Start Game button
-* How to Play Button
-* Menu button
-* Win screen 
-* Loss screen
+* How_to_play_button
+* Infection_progress_bar_background
+* Infection_progress_bar_filler
+* Menu_button
+* Start_Game_Button
